@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="lwky.oplus.aon">
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature
+        android:name="android.hardware.camera.front"
+        android:required="true" />
+
+    <application
+        android:allowBackup="false"
+        android:defaultToDeviceProtectedStorage="true"
+        android:directBootAware="true"
+        android:hasCode="true"
+        android:label="Oplus AON Service"
+        android:supportsRtl="true"
+        android:usesCleartextTraffic="false">
+        <service
+            android:name=".AONAttentionService"
+            android:directBootAware="true"
+            android:exported="true"
+            android:permission="android.permission.BIND_ATTENTION_SERVICE"
+            android:process=":attention">
+            <intent-filter>
+                <action android:name="android.service.attention.AttentionService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

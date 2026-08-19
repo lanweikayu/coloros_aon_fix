@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="config_adaptive_sleep_available">true</bool>
+    <integer name="config_attentionMaximumExtension">12000000</integer>
+    <string name="config_defaultAttentionService" translatable="false">lwky.oplus.aon/lwky.oplus.aon.AONAttentionService</string>
+    <string name="config_systemVisualIntelligence" translatable="false">lwky.oplus.aon</string>
+</resources>
